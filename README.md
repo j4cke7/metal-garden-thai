@@ -5,21 +5,21 @@
 <p align="center">ม็อดแปลไทยจากแฟนเกม เปลี่ยนข้อความภาษาอังกฤษในเกมเป็นภาษาไทย ถอนม็อดแล้วกลับเป็นภาษาอังกฤษ<br>
 <sub>Fan-made Thai translation mod for Metal Garden on Steam (Windows). It replaces the game's English text with Thai.</sub></p>
 
-<h2 align="center"><a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.0-build25346902/Metal-Garden-Thai-build25346902-v1.0.0.zip">⬇️ ดาวน์โหลดม็อด (.zip, 1.7 MiB)</a></h2>
+<h2 align="center"><a href="https://github.com/j4cke7/metal-garden-thai/releases/download/v1.0.1-build27420086/Metal-Garden-Thai-build27420086-v1.0.1.zip">⬇️ ดาวน์โหลดม็อด (.zip, 1.7 MiB)</a></h2>
 
 <p align="center">
-<b>รุ่น 1.0.0</b> · อัปเดต 9 ธ.ค. 2569 · ใช้กับ Steam (Windows) build 25346902<br>
+<b>รุ่น 1.0.1</b> · อัปเดต 19 ธ.ค. 2569 · ใช้กับ Steam (Windows) build 27420086<br>
 <sub>ใช้ลิงก์นี้เท่านั้น ปุ่ม Code สีเขียวของ GitHub ไม่ใช่ไฟล์ม็อด</sub>
 </p>
 
 <p align="center">
-<a href="#ติดตั้ง">วิธีติดตั้ง</a> · <a href="https://github.com/j4cke7/metal-garden-thai/releases/tag/v1.0.0-build25346902">มีอะไรใหม่</a> · <a href="https://store.steampowered.com/app/3539440/Metal_Garden/">หน้าเกมบน Steam</a> · <a href="https://github.com/j4cke7/metal-garden-thai/issues">แจ้งปัญหา</a> · <a href="https://github.com/j4cke7">ม็อดเกมอื่น</a>
+<a href="#ติดตั้ง">วิธีติดตั้ง</a> · <a href="https://github.com/j4cke7/metal-garden-thai/releases/tag/v1.0.1-build27420086">มีอะไรใหม่</a> · <a href="https://store.steampowered.com/app/3539440/Metal_Garden/">หน้าเกมบน Steam</a> · <a href="https://github.com/j4cke7/metal-garden-thai/issues">แจ้งปัญหา</a> · <a href="https://github.com/j4cke7">ม็อดเกมอื่น</a>
 </p>
 
 ## ติดตั้ง
 
 1. ปิดเกม แล้วแตกไฟล์ ZIP ทั้งหมดไว้ที่ไหนก็ได้ อย่าเปิด `Install.cmd` จากในไฟล์ ZIP โดยตรง
-2. ดับเบิลคลิก `Install.cmd` แล้วรอจนขึ้นว่าเสร็จ ถ้าตัวติดตั้งหาเกมไม่เจอ จะเปิดหน้าต่างให้เลือกโฟลเดอร์เกม
+2. ดับเบิลคลิก `Install.cmd` แล้วรอจนขึ้นว่าเสร็จ ถ้าตัวติดตั้งหาเกมไม่เจอ จะเปิดหน้าต่างให้เลือกโฟลเดอร์เกม มีรุ่นเก่า (1.0.0) ติดตั้งอยู่ก็ติดตั้งทับได้เลย ไม่ต้องถอนก่อน
 3. ภาษาไทยอยู่ในช่องภาษาอังกฤษ ถ้าเกมขึ้นหน้าเลือกภาษาตอนเปิดครั้งแรก ให้เลือก **English** ถ้าเคยเลือกภาษาอื่นไว้ ให้เลือก **English** ในเมนูภาษา
 
 ## ถอนม็อด
@@ -48,7 +48,7 @@
 <summary><b>ตรวจไฟล์และสัญญาอนุญาต</b></summary>
 
 - ตัวติดตั้งเป็นสคริปต์ PowerShell ที่อ่านได้: [Patch.ps1](source/Patch.ps1)
-- SHA-256 ของ ZIP: `7fbc799632d0e717402c01460e711200f3191b9a273e087f0e9f235cbfb6d92a`
+- SHA-256 ของ ZIP: `88e755a4821488bce8700fee952581843fbbfb3e48fd20e3b691118e28fa2340`
 - [สัญญาอนุญาตฟอนต์](licenses/): Chakra Petch, Kanit, Mitr, Sarabun ใช้ SIL OFL 1.1 ผสานเข้ากับฟอนต์ของเกม
 
 </details>

@@ -6,7 +6,7 @@ param(
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $maximumAssetBytes = 1073741824
-$Game = @{Title='Metal Garden'; Process='MetalGarden'; AppId='3539440'; Build='25346902'; AnyLocation=$true}
+$Game = @{Title='Metal Garden'; Process='MetalGarden'; AppId='3539440'; Build='27420086'; AnyLocation=$true}
 # Shared installer steps. The game part sets $Game (Title, Process, AppId, Build, AnyLocation), $GameRoot and $maximumAssetBytes.
 function Assert-Hash($Value) {
     if ($Value -isnot [string] -or $Value -cnotmatch '^[0-9a-f]{64}$') { throw 'Invalid SHA-256 format.' }
@@ -246,9 +246,9 @@ function Read-SteamBuild {
 # Each extra file (an IoStore game's empty container beside the pak, a language folder's files) is this mod's only at the
 # SHA-256 and size this package names, or at an earlier release's (its `previous`): Install copies it with the pak, replacing an
 # earlier release's file, and Uninstall removes it and then its folder when empty.
-$Patch = @{Folder='MetalGarden/Content/Paks'; Name='MetalGarden-Windows_P.pak'; Sha='cf58d4294ac5367a4c8d951b29f7a1a3e85d0fd993ee0a0ff3f20d11414da065'; Size=3488583; Test=$false}
-$Previous = Read-PinnedList '[]'
-$Original = ConvertTo-Map (ConvertFrom-Json '{"MetalGarden/Content/Paks/MetalGarden-Windows.pak":"25564560d8f4fc662049ad119ca1b1186cc60be2fd024aabbfa5defbb43e983d"}')
+$Patch = @{Folder='MetalGarden/Content/Paks'; Name='MetalGarden-Windows_P.pak'; Sha='33728ab97ad6e25cc72e814634a7a663560864fb6a0069f3cbc2349541c735f1'; Size=3488673; Test=$false}
+$Previous = Read-PinnedList '[{"sha256":"cf58d4294ac5367a4c8d951b29f7a1a3e85d0fd993ee0a0ff3f20d11414da065","size":3488583}]'
+$Original = ConvertTo-Map (ConvertFrom-Json '{"MetalGarden/Content/Paks/MetalGarden-Windows.pak":"e2a8f9a81664af5d9a61d91c5c4ca60796182d2e61f29e6af9f8a5561c09dfaf"}')
 $Processes = Read-PinnedList '["MetalGarden", "MetalGarden-Win64-Shipping"]'
 $Extra = Read-PinnedList '[{"member":"MetalGarden-Windows_P.ucas","target":"MetalGarden/Content/Paks/MetalGarden-Windows_P.ucas","sha256":"b6df829f76c9b55d141c15a97fc86ea85ef086ed563ef05f83469108b6f4ff20","size":64,"previous":[]},{"member":"MetalGarden-Windows_P.utoc","target":"MetalGarden/Content/Paks/MetalGarden-Windows_P.utoc","sha256":"230ca1b30ecdc7cc063b930c63e284b51bfde785537455f487b70cad5327d3e6","size":206,"previous":[]}]'
 # A game that keeps its chosen language in a save (package.language_reset in ui/games.json) shows missing strings once this mod's
